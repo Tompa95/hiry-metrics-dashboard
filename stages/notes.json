@@ -1,116 +1,110 @@
 {
- "generated": "2026-11-27 08:08",
+ "generated": "2026-11-30 09:52",
  "notes": {
-  "5e1f7bca-e8b5-4235-8960-ba4d04ef8d93": {
-   "summary": "Tom told Alexa he sent new slots to Ramiro and Jesus, waiting for them to pick one",
-   "source": "slack",
-   "update_date": "2026-11-24",
-   "call_date": null
-  },
   "09812210-e6d3-4942-aac4-c5647a9dbf42": {
-   "summary": "Cindy hasn't replied, so Sarah will still try to get Julius in with her this week",
+   "summary": "Cindy hasn't replied, Sarah still trying to get Julius in with her this week",
    "source": "airtable",
    "update_date": "2026-11-23",
    "call_date": null
   },
   "618bcc8e-9b51-45c5-84a0-b36d71b26a46": {
-   "summary": "Kisha moved her call with Damien to Thu 26 Nov, 11:30 AM EST",
+   "summary": "Checked in on Kisha's call with Damien, waiting on her reply about how it went",
    "source": "airtable",
-   "update_date": "2026-11-25",
+   "update_date": "2026-11-27",
    "call_date": "2026-11-26"
   },
   "98016c9e-1730-49b1-8ab6-415b1ebdfeb9": {
-   "summary": "Call is scheduled for today, Fri 27 Nov, 8:30 AM ART",
+   "summary": "Final call with Damien is set, date still to be confirmed",
    "source": "airtable",
-   "update_date": "2026-11-27",
+   "update_date": "2026-11-30",
    "call_date": "2026-11-27"
   },
+  "afa49f7a-a44b-4d1f-a0c6-e430274e447a": {
+   "summary": "Interview with Richard set for Tue 1 Dec at 10:30 AM, Tom just moved her to the right stage",
+   "source": "airtable",
+   "update_date": "2026-11-30",
+   "call_date": "2026-12-01"
+  },
   "3e394b68-c7af-469d-a297-493b524c75a0": {
-   "summary": "Tom asked Reinis for a yes or no on each candidate, with Maaz listed as call done",
-   "source": "slack",
-   "update_date": "2026-11-07",
+   "summary": "Interview took place, Sarah told him the client is reviewing and asked him to keep her posted",
+   "source": "airtable",
+   "update_date": "2026-10-28",
    "call_date": "2026-10-27"
   },
   "70ed34c8-384b-49da-8904-8c28513208df": {
-   "summary": "Tom asked Reinis for a yes or no on each candidate, with Tajdar listed as call done",
-   "source": "slack",
-   "update_date": "2026-11-07",
+   "summary": "Interview took place, Sarah said they will be in touch once the client responds",
+   "source": "airtable",
+   "update_date": "2026-10-28",
    "call_date": "2026-10-26"
   },
   "f3311969-193b-4cb0-90ab-ef4e03702e12": {
-   "summary": "Tom asked Reinis for a yes or no on each candidate, with Randolph listed as call done",
-   "source": "slack",
-   "update_date": "2026-11-07",
+   "summary": "Sarah told him Elm & Herb feedback is not in yet and will update him once it is",
+   "source": "airtable",
+   "update_date": "2026-11-02",
    "call_date": "2026-10-29"
   },
   "904bc726-5038-4984-a0d3-89421cea5804": {
-   "summary": "Sarah told Paul she's chasing Elm & Herb for feedback and will update him once she hears",
+   "summary": "Told Paul we're chasing Elm & Herb for feedback today and will update him when we hear",
    "source": "airtable",
    "update_date": "2026-11-26",
    "call_date": "2026-10-28"
   },
   "a0e05617-5663-4008-81c7-2139281c4e73": {
-   "summary": "Tom asked Reinis for a yes or no on each candidate, with Matija listed as call done",
-   "source": "slack",
-   "update_date": "2026-11-07",
+   "summary": "Interview done, Matija thinks it went well and is waiting for feedback",
+   "source": "airtable",
+   "update_date": "2026-11-06",
    "call_date": "2026-11-05"
   },
   "7e3aae38-774d-4fd8-8537-f39a888e9fbe": {
-   "summary": "Sarah recommended advancing Cooper over Maria, since the role was rescoped to Meta first",
+   "summary": "Cindy says she needs the primary goal and thinks neither Maria nor Cooper fits the job entirely",
    "source": "slack",
-   "update_date": "2026-11-16",
+   "update_date": "2026-11-13",
    "call_date": "2026-11-11"
   },
   "a9a1fa5c-57e8-48ac-9693-2a0442c3fb5e": {
-   "summary": "Cooper should meet a second person, and Sarah asked Cindy who and for the booking link",
+   "summary": "Cindy asked if Cooper should meet someone else too, Sarah said yes and asked for the interviewer",
    "source": "slack",
    "update_date": "2026-11-17",
    "call_date": "2026-11-11"
   },
   "8360f7b7-ca31-4804-89c9-a072f7aaffa8": {
-   "summary": "Maksis said Adrian spoke a lot about full-funnel strategy and landing pages, less about creative strategy",
+   "summary": "Maksis says he focused on full-funnel strategy, not much track record, role on hold",
    "source": "airtable",
    "update_date": "2026-11-25",
    "call_date": null
   },
   "3b58e8ad-f2bb-484d-b212-073ef3cad4fb": {
-   "summary": "Maksis said Andres is experienced but mostly in men's testosterone, unsure it translates to beauty",
+   "summary": "Maksis says he is clearly experienced but mostly in one niche, unsure it translates to beauty",
    "source": "airtable",
    "update_date": "2026-11-25",
    "call_date": "2026-11-13"
   },
   "ae3dacd5-f815-4ca9-bf72-eee85d203d01": {
-   "summary": "Alexa's call with Jesus was on 25 Nov, she'll talk it through with Cupids and come back",
+   "summary": "Call with Alexa done 25 Nov, she is discussing with the Cupids team and will come back",
    "source": "airtable",
    "update_date": "2026-11-27",
    "call_date": "2026-11-25"
   },
-  "77c19015-1698-46d5-b44a-c1bcbcb69fa6": {
-   "summary": "Tom asked Rami how the call with Erion went and whether he liked him",
-   "source": "slack",
-   "update_date": "2026-11-26",
-   "call_date": "2026-11-25"
-  },
   "781bb41d-bcfa-4091-bc92-8c76daa1ca22": {
-   "summary": "Matthew made one advertorial and is making the other one today",
+   "summary": "Sarah checked in on how the Pestlab test went, waiting to hear back from Matthew",
    "source": "airtable",
-   "update_date": "2026-11-25",
-   "call_date": "2026-10-23"
+   "update_date": "2026-11-30",
+   "call_date": null
   },
   "4517f868-edf7-4766-8ae3-483f8aae5046": {
-   "summary": "Shayan still has no test task, but thinks it will come today, and Sarah is asking Maksis",
+   "summary": "Still no test task, Shayan thinks it may arrive today, Sarah is asking Maksis",
    "source": "airtable",
    "update_date": "2026-11-27",
    "call_date": "2026-11-18"
   },
   "5193770c-aed9-45f7-a4e5-4ec900e7c5f1": {
-   "summary": "Farooq is doing a test task with the client directly",
+   "summary": "Doing a test task directly with the client",
    "source": "airtable",
    "update_date": "2026-11-23",
    "call_date": "2026-11-18"
   },
   "22954344-bdb0-471c-9bd3-36d8e6fdb436": {
-   "summary": "Sent the client a message about the finished task to get a final say",
+   "summary": "Tom messaged the client about her finished task to get a final say",
    "source": "airtable",
    "update_date": "2026-11-22",
    "call_date": null
@@ -122,57 +116,51 @@
    "call_date": null
   },
   "b276e180-09be-4bd2-940d-9dfec15d5a3e": {
-   "summary": "Mohamed said Adam is revising the videos from his test task, in a second round",
-   "source": "slack",
-   "update_date": "2026-11-26",
+   "summary": "Sarah checked in on how the Pestlab trial is going, waiting to hear back",
+   "source": "airtable",
+   "update_date": "2026-11-30",
    "call_date": null
   },
   "a67becfb-6f27-48fb-8293-8a44140cc7a5": {
-   "summary": "Maksis confirmed he's giving Artem an editing trial, start date still to be confirmed",
+   "summary": "Maksis confirmed he is giving Artem an editing trial, start date still tbc",
    "source": "airtable",
    "update_date": "2026-11-25",
    "call_date": "2026-11-24"
   },
   "07adfed5-c738-47f1-a541-6f02b8abb48d": {
-   "summary": "Maksis said Adam is on a test trial and Joseph is fully on board",
+   "summary": "Maksis says Adam is on a test trial and that Joseph is fully on board",
    "source": "slack",
    "update_date": "2026-11-25",
    "call_date": "2026-11-13"
   },
   "dee1f4ff-233c-419f-a4f8-d2c7c5061952": {
-   "summary": "Mohamed said Martin's ad account got banned, so they will launch again on a new one",
-   "source": "slack",
-   "update_date": "2026-11-25",
+   "summary": "Asked Martin for an update on his Pestlab trial, waiting to hear back",
+   "source": "airtable",
+   "update_date": "2026-11-30",
    "call_date": null
   },
   "2f287b79-0267-4714-82c9-615752f16912": {
-   "summary": "Send the client a push to see if they want to reconsider the hire for now",
+   "summary": "Pushing the client to see if they want to reconsider the hire for now",
    "source": "airtable",
    "update_date": "2026-11-22",
    "call_date": null
   },
   "3e07a709-2f16-485f-92e4-1f37396d6c6c": {
-   "summary": "Sarah asked Gareth to send the signed contract, after he confirmed all good on WhatsApp",
+   "summary": "Gareth confirmed the contract is all good, Sarah asked him to send the signed copy",
    "source": "airtable",
    "update_date": "2026-11-26",
    "call_date": "2026-11-05"
   },
-  "f074adaa-0d9d-4a13-8893-f38db6e19d3b": {
-   "summary": "Gina is going to sign, final proposal sent and she's been looped in with the team",
-   "source": "airtable",
-   "update_date": "2026-11-27",
-   "call_date": "2026-11-24"
-  },
   "a1cc3735-6666-4d09-9835-99644ab9991e": {
-   "summary": "Final interview with Alexa booked for Mon 30 Nov, and Sarah sent Ivan a good luck note",
+   "summary": "Final interview scheduled for Tuesday, Dec 1",
    "source": "airtable",
-   "update_date": "2026-11-26",
-   "call_date": "2026-11-30"
+   "update_date": "2026-11-30",
+   "call_date": "2026-12-01"
   },
   "db25dad9-6788-4281-8424-d8c7f85f53a1": {
-   "summary": "Interview done with Richard, he asked for more base than his profile shows, Tom is checking OTE",
-   "source": "airtable",
-   "update_date": "2026-11-26",
+   "summary": "Santiago is keen but wants a higher base plus bonus and won't take the lower offer",
+   "source": "slack",
+   "update_date": "2026-11-27",
    "call_date": "2026-11-24"
   }
  }
