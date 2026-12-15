@@ -1,215 +1,215 @@
 {
- "generated": "2026-12-14 08:51",
+ "generated": "2026-12-15 08:20",
  "notes": {
-  "a950ce64-6449-43d2-8273-8d7e9c8f0708": {
-   "summary": "Client asked Tom to book Matthew, Tom is checking for an updated booking link.",
+  "943ba68a-1d39-4655-bea2-79968ce99da8": {
+   "summary": "Call went well; client will share updates today.",
    "source": "airtable",
-   "update_date": "2026-12-10",
-   "call_date": null
+   "update_date": "2026-12-15",
+   "call_date": "2026-12-14"
   },
-  "4e98264a-709d-44af-9ab6-667c25107490": {
-   "summary": "Tom asked Thomas to let him know so he can book Cauhe straight up.",
-   "source": "slack",
-   "update_date": "2026-12-10",
+  "9d5c666e-eeed-4a3d-982e-53db4cf316b8": {
+   "summary": "Interview booked with Maksis for Wed 16 Dec, 1:15 PM Philippine time.",
+   "source": "airtable",
+   "update_date": "2026-12-15",
+   "call_date": "2026-12-16"
+  },
+  "712bbb92-e338-4695-9e44-d809324f30af": {
+   "summary": "Interview with Reinis booked for Thu 17 Dec, 45 minutes; candidate confirmed.",
+   "source": "airtable",
+   "update_date": "2026-12-15",
+   "call_date": "2026-12-17"
+  },
+  "a948d0d6-afac-404e-8481-a2a6b0db8f2f": {
+   "summary": "Test task submitted; waiting for results.",
+   "source": "airtable",
+   "update_date": "2026-12-14",
    "call_date": null
   },
   "78bdd23a-ce60-4df0-823b-52b5e182d7cf": {
-   "summary": "Ani asked to schedule Daniel for the week of Dec 21st, Tom is booking all 3 in.",
-   "source": "slack",
-   "update_date": "2026-12-11",
-   "call_date": null
-  },
-  "c6e89bb2-439f-44fe-87aa-0a78ba283682": {
-   "summary": "Ahmed wants the candidate to rebook after missing a slot, Tom is on it.",
-   "source": "slack",
-   "update_date": "2026-12-13",
-   "call_date": null
-  },
-  "a948d0d6-afac-404e-8481-a2a6b0db8f2f": {
-   "summary": "Ahmed asked Tom to have Roop book a call via the calendar link, Tom agreed.",
-   "source": "slack",
-   "update_date": "2026-12-11",
-   "call_date": null
-  },
-  "0b867ffb-9c0c-4e69-bb52-0616aebe6258": {
-   "summary": "Tom relayed Carlo's reply on his past ad budgets and his Lead Creative Strategist role at Stryde.",
-   "source": "slack",
-   "update_date": "2026-12-14",
-   "call_date": null
-  },
-  "943ba68a-1d39-4655-bea2-79968ce99da8": {
-   "summary": "Nenad booked Mon 14 Dec at 10:30am CET by email, Tom confirmed and told Ani.",
-   "source": "airtable",
-   "update_date": "2026-12-03",
-   "call_date": "2026-12-14"
-  },
-  "09812210-e6d3-4942-aac4-c5647a9dbf42": {
-   "summary": "Anthony cancelled today's 12:00 call, Julius is waiting on a new interview slot.",
+   "summary": "Candidate booked in for a slot on Dec 21.",
    "source": "airtable",
    "update_date": "2026-12-14",
-   "call_date": "2026-12-02"
+   "call_date": "2026-12-21"
   },
-  "16ffc6a8-2ed1-4679-adcd-f41b24ff6431": {
-   "summary": "Call booked with the client for Fri 18 Dec at 10:00am ET.",
-   "source": "airtable",
-   "update_date": "2026-12-11",
-   "call_date": "2026-12-18"
-  },
-  "43f32ec8-2da4-41bb-9f3f-fa0ce8fc6866": {
-   "summary": "Rita confirmed Paulius's interview is booked for Thu 17 Dec at 8:30am ET, invites sent.",
-   "source": "slack",
-   "update_date": "2026-12-11",
-   "call_date": "2026-12-17"
-  },
-  "fa46a1c9-addf-426d-ab78-86abf422acdf": {
-   "summary": "Interview booked with Maksis for Wed 16 Dec at 7:30am EST, confirmed by Roop.",
-   "source": "airtable",
-   "update_date": "2026-12-14",
-   "call_date": "2026-12-16"
-  },
-  "ca6d9850-a6ff-431e-aa8b-5324b0e113af": {
-   "summary": "Interview booked with Maksis for Tue 15 Dec at 6:00pm Philippine time, confirmed by Allan.",
-   "source": "airtable",
-   "update_date": "2026-12-14",
-   "call_date": "2026-12-15"
-  },
-  "b6f4c1da-e7d4-4b22-aba2-8e9f60e52c83": {
-   "summary": "Interview booked for Mon 14 Dec at 9:00pm Philippine time with Elena, then Anete, confirmed by Francesca.",
+  "d90516d4-9984-45c2-90d3-17e011451875": {
+   "summary": "Call booked for Monday Dec 14 at 3 pm Budapest time.",
    "source": "airtable",
    "update_date": "2026-12-14",
    "call_date": "2026-12-14"
   },
   "744a5683-e879-46f5-a231-858252691ae2": {
-   "summary": "Tom booked a call with Ahmed for Mon 14 Dec at 3:30pm CE.",
+   "summary": "Call with Ahmed booked for Monday at 3:30 PM CE.",
    "source": "airtable",
    "update_date": "2026-12-14",
    "call_date": "2026-12-14"
   },
-  "d90516d4-9984-45c2-90d3-17e011451875": {
-   "summary": "Call booked for Mon 14 Dec at 3pm Budapest time.",
+  "c6e89bb2-439f-44fe-87aa-0a78ba283682": {
+   "summary": "Call with Ahmed booked for Tuesday Dec 15, 10:30 to 11:00 PM Vietnam time.",
    "source": "airtable",
    "update_date": "2026-12-14",
-   "call_date": "2026-12-14"
+   "call_date": "2026-12-15"
   },
-  "3e394b68-c7af-469d-a297-493b524c75a0": {
-   "summary": "Tom is emailing Maaz a hold after Reinis asked for two weeks on 25 Nov.",
-   "source": "airtable",
-   "update_date": "2026-12-02",
-   "call_date": "2026-10-27"
-  },
-  "70ed34c8-384b-49da-8904-8c28513208df": {
-   "summary": "Tajdar confirmed the interview took place, Sarah said Hiry will follow up once the client replies.",
-   "source": "airtable",
-   "update_date": "2026-10-28",
-   "call_date": "2026-10-26"
-  },
-  "f3311969-193b-4cb0-90ab-ef4e03702e12": {
-   "summary": "Sarah told Randolph there is no Elm & Herb feedback yet, with an update to follow.",
-   "source": "airtable",
-   "update_date": "2026-11-02",
-   "call_date": "2026-10-29"
-  },
-  "904bc726-5038-4984-a0d3-89421cea5804": {
-   "summary": "Sarah is chasing Elm & Herb for feedback and will update Paul when there is news.",
-   "source": "airtable",
-   "update_date": "2026-11-26",
-   "call_date": "2026-10-28"
-  },
-  "a0e05617-5663-4008-81c7-2139281c4e73": {
-   "summary": "Matija said the interview went well and is waiting for feedback.",
-   "source": "airtable",
-   "update_date": "2026-11-06",
-   "call_date": "2026-11-05"
-  },
-  "7e3aae38-774d-4fd8-8537-f39a888e9fbe": {
-   "summary": "Maria said the interview was great and is open to future part-time marketing roles.",
-   "source": "airtable",
-   "update_date": "2026-11-13",
-   "call_date": "2026-11-11"
-  },
-  "a9a1fa5c-57e8-48ac-9693-2a0442c3fb5e": {
-   "summary": "Cooper is still very interested, Sarah is waiting on Cindy for the 2nd interview.",
-   "source": "airtable",
-   "update_date": "2026-12-01",
-   "call_date": "2026-11-11"
-  },
-  "8360f7b7-ca31-4804-89c9-a072f7aaffa8": {
-   "summary": "Sarah asked Maksis if Adrian is ok to close off so the candidate can be told.",
+  "b6f4c1da-e7d4-4b22-aba2-8e9f60e52c83": {
+   "summary": "Both interviewers liked Francesca; Sarah offered help with the offer and contract.",
    "source": "slack",
-   "update_date": "2026-12-04",
+   "update_date": "2026-12-15",
+   "call_date": "2026-12-14"
+  },
+  "ca6d9850-a6ff-431e-aa8b-5324b0e113af": {
+   "summary": "Interview with Maksis booked for Tue 15 Dec, 6:00 to 6:30 PM Philippine time.",
+   "source": "airtable",
+   "update_date": "2026-12-14",
+   "call_date": "2026-12-15"
+  },
+  "fa46a1c9-addf-426d-ab78-86abf422acdf": {
+   "summary": "Interview with Maksis booked for Wed 16 Dec, 7:30 AM EST.",
+   "source": "airtable",
+   "update_date": "2026-12-14",
+   "call_date": "2026-12-16"
+  },
+  "7ffb9901-a920-401e-850e-182bc20ac660": {
+   "summary": "Client is sending the test task directly; waiting on task details and deadline.",
+   "source": "airtable",
+   "update_date": "2026-12-11",
    "call_date": null
   },
-  "3b58e8ad-f2bb-484d-b212-073ef3cad4fb": {
-   "summary": "Sarah asked Maksis if Andres is ok to close off so the candidate can be told.",
+  "43f32ec8-2da4-41bb-9f3f-fa0ce8fc6866": {
+   "summary": "Client confirmed interview for Thu Dec 17, 8:30 to 9:00 AM ET.",
    "source": "slack",
-   "update_date": "2026-12-04",
-   "call_date": "2026-11-13"
+   "update_date": "2026-12-11",
+   "call_date": "2026-12-17"
   },
-  "1a45306d-9656-4849-b6d4-4280db0912b0": {
-   "summary": "Sarah told Kleo there is no Rumi decision yet, with an answer hoped for early January.",
+  "16ffc6a8-2ed1-4679-adcd-f41b24ff6431": {
+   "summary": "Call with client booked for Fri Dec 18, 10:00 to 10:30 AM ET.",
+   "source": "airtable",
+   "update_date": "2026-12-11",
+   "call_date": "2026-12-18"
+  },
+  "c550807a-bb16-4ace-b5b6-cd36f754b1f5": {
+   "summary": "Test task sent Friday with a 24 hour deadline; awaiting submission time.",
+   "source": "airtable",
+   "update_date": "2026-12-11",
+   "call_date": null
+  },
+  "9c1741d7-c8f6-4683-a51b-b1eb634dd9ab": {
+   "summary": "Client asked if Audrius can provide the signed reference letter requested.",
+   "source": "slack",
+   "update_date": "2026-12-15",
+   "call_date": null
+  },
+  "a950ce64-6449-43d2-8273-8d7e9c8f0708": {
+   "summary": "Follow-up sent; waiting for the client to share a Calendly link.",
    "source": "airtable",
    "update_date": "2026-12-14",
-   "call_date": "2026-12-03"
+   "call_date": null
+  },
+  "db25dad9-6788-4281-8424-d8c7f85f53a1": {
+   "summary": "Trial month running since Dec 4; client contacts are away, so Tomas is checking in.",
+   "source": "airtable",
+   "update_date": "2026-12-09",
+   "call_date": "2026-12-02"
+  },
+  "09812210-e6d3-4942-aac4-c5647a9dbf42": {
+   "summary": "Final round with Anthony rebooked for Wed 16 Dec, 2:00 PM Dubai time after a cancellation.",
+   "source": "airtable",
+   "update_date": "2026-12-14",
+   "call_date": "2026-12-16"
   },
   "5bf04d2c-6d8a-4732-8575-5638d5a67cef": {
-   "summary": "Sarah asked Maksis whether to close Jovanni out or keep them as a backup.",
+   "summary": "Sarah asked Maksis whether to close out Jovanni or keep him as a backup.",
    "source": "slack",
    "update_date": "2026-12-11",
    "call_date": "2026-12-04"
   },
-  "9c1741d7-c8f6-4683-a51b-b1eb634dd9ab": {
-   "summary": "Tom asked Audrius for a reference letter and contact, Elie wants proof after the call.",
+  "1a45306d-9656-4849-b6d4-4280db0912b0": {
+   "summary": "Told Kleo Rumi has no decision yet; will update if they move ahead.",
    "source": "airtable",
-   "update_date": "2026-12-11",
-   "call_date": "2026-12-10"
+   "update_date": "2026-12-14",
+   "call_date": "2026-12-03"
   },
-  "4517f868-edf7-4766-8ae3-483f8aae5046": {
-   "summary": "Sarah told Maksis Shayan and Farooq are on tests and asked for any feedback.",
+  "3b58e8ad-f2bb-484d-b212-073ef3cad4fb": {
+   "summary": "Sarah asked Maksis whether Andres can be closed off so the candidate can be told.",
    "source": "slack",
-   "update_date": "2026-12-11",
-   "call_date": "2026-11-18"
-  },
-  "5193770c-aed9-45f7-a4e5-4ec900e7c5f1": {
-   "summary": "Sarah told Maksis Shayan and Farooq are on tests and asked for any feedback.",
-   "source": "slack",
-   "update_date": "2026-12-11",
-   "call_date": "2026-11-18"
-  },
-  "c550807a-bb16-4ace-b5b6-cd36f754b1f5": {
-   "summary": "Ahmed sent Moncef the paid test task Friday with a 24-hour deadline, Tom will chase submission.",
-   "source": "airtable",
-   "update_date": "2026-12-11",
-   "call_date": null
-  },
-  "7ffb9901-a920-401e-850e-182bc20ac660": {
-   "summary": "Hugo said the trial was sent to Barney, with a 3-5 day deadline.",
-   "source": "slack",
-   "update_date": "2026-12-11",
-   "call_date": null
-  },
-  "a67becfb-6f27-48fb-8293-8a44140cc7a5": {
-   "summary": "Sarah told Maksis Adam and Artem are still on trial and asked for feedback.",
-   "source": "slack",
-   "update_date": "2026-12-11",
-   "call_date": "2026-11-24"
-  },
-  "07adfed5-c738-47f1-a541-6f02b8abb48d": {
-   "summary": "Sarah told Maksis Adam and Artem are still on trial and asked for feedback.",
-   "source": "slack",
-   "update_date": "2026-12-11",
+   "update_date": "2026-12-04",
    "call_date": "2026-11-13"
   },
+  "8360f7b7-ca31-4804-89c9-a072f7aaffa8": {
+   "summary": "Adrian was told Rumi chose another candidate; kept in talent pool.",
+   "source": "airtable",
+   "update_date": "2026-12-14",
+   "call_date": null
+  },
+  "a9a1fa5c-57e8-48ac-9693-2a0442c3fb5e": {
+   "summary": "Cooper still keen with no rush; second interview still waiting on the client.",
+   "source": "airtable",
+   "update_date": "2026-12-01",
+   "call_date": "2026-11-11"
+  },
+  "7e3aae38-774d-4fd8-8537-f39a888e9fbe": {
+   "summary": "Maria said the interview went great and is open to future part-time marketing roles.",
+   "source": "airtable",
+   "update_date": "2026-11-13",
+   "call_date": "2026-11-11"
+  },
   "dee1f4ff-233c-419f-a4f8-d2c7c5061952": {
-   "summary": "Martin is on hold while Pestlab sorts a payment issue, possibly via another ad account.",
+   "summary": "Still on hold; client has not yet fixed an account setup issue.",
    "source": "airtable",
    "update_date": "2026-12-09",
    "call_date": null
   },
-  "db25dad9-6788-4281-8424-d8c7f85f53a1": {
-   "summary": "Santiago is in his paid trial month since Fri 4 Dec, Tom is checking in with him.",
+  "07adfed5-c738-47f1-a541-6f02b8abb48d": {
+   "summary": "Adam reports no contract yet and believes the trial period is still running; checking with Maksis.",
    "source": "airtable",
-   "update_date": "2026-12-09",
-   "call_date": "2026-12-02"
+   "update_date": "2026-12-15",
+   "call_date": "2026-11-13"
+  },
+  "a67becfb-6f27-48fb-8293-8a44140cc7a5": {
+   "summary": "Checked in with Artem on 14 Dec about trial or ongoing role; no reply yet.",
+   "source": "airtable",
+   "update_date": "2026-12-15",
+   "call_date": "2026-11-24"
+  },
+  "5193770c-aed9-45f7-a4e5-4ec900e7c5f1": {
+   "summary": "Farooq is still on a test; Sarah asked Maksis for feedback.",
+   "source": "slack",
+   "update_date": "2026-12-11",
+   "call_date": "2026-11-18"
+  },
+  "4517f868-edf7-4766-8ae3-483f8aae5046": {
+   "summary": "Shayan is on a test; Sarah asked Maksis for feedback on the editors.",
+   "source": "slack",
+   "update_date": "2026-12-11",
+   "call_date": "2026-11-18"
+  },
+  "a0e05617-5663-4008-81c7-2139281c4e73": {
+   "summary": "Interview done; Matija thinks it went well and is waiting for feedback.",
+   "source": "airtable",
+   "update_date": "2026-11-06",
+   "call_date": "2026-11-05"
+  },
+  "904bc726-5038-4984-a0d3-89421cea5804": {
+   "summary": "Sarah is chasing Elm and Herb for feedback and will update Paul.",
+   "source": "airtable",
+   "update_date": "2026-11-26",
+   "call_date": "2026-10-28"
+  },
+  "f3311969-193b-4cb0-90ab-ef4e03702e12": {
+   "summary": "Told Randolph Elm and Herb feedback is not in yet; will update once received.",
+   "source": "airtable",
+   "update_date": "2026-11-02",
+   "call_date": "2026-10-29"
+  },
+  "70ed34c8-384b-49da-8904-8c28513208df": {
+   "summary": "Tajdar confirmed the interview happened; told them we will be in touch after client feedback.",
+   "source": "airtable",
+   "update_date": "2026-10-28",
+   "call_date": "2026-10-26"
+  },
+  "3e394b68-c7af-469d-a297-493b524c75a0": {
+   "summary": "Reinis asked for a two-week hold on 25 Nov; Tomas emailing Maaz, no chase before 9 Dec.",
+   "source": "airtable",
+   "update_date": "2026-12-02",
+   "call_date": "2026-10-27"
   }
  }
 }
